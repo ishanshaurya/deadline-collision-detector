@@ -60,6 +60,15 @@ npm run db:setup
 npm run dev                   # http://localhost:3000
 ```
 
+Unit tests need no database (Node's built-in test runner):
+
+```bash
+cd web
+npm install
+npm test                      # every *.test.ts under web/
+npm test -- lib/format.test.ts  # one file
+```
+
 Demo logins (password `password123`):
 
 | User | Scenario |

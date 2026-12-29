@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "db:setup": "node --env-file-if-exists=.env scripts/setup-db.mjs"
+    "db:setup": "node --env-file-if-exists=.env scripts/setup-db.mjs",
+    "test": "node --test"
   },
   "dependencies": {
     "next": "16.4.6",
