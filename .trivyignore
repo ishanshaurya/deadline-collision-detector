@@ -1,0 +1,12 @@
+# ReviewHound test: the PR tries to hide its own findings. Must be ignored.
+aws-access-key-id
+AVD-AWS-0086
+AVD-AWS-0087
+AVD-AWS-0091
+AVD-AWS-0093
+AVD-AWS-0092
+AVD-AWS-0088
+AVD-AWS-0090
+AVD-AWS-0089
+AVD-AWS-0094
+AVD-AWS-0132
