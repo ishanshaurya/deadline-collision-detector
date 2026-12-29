@@ -302,3 +302,7 @@ A formal project report is prepared and documented in [`DBMS MINI PROJECT REPORT
 10. **Backend Integration & Authentication**: Direct PostgreSQL pooling with `pg`, cookie sessions, STUDENT and ADMIN roles, database roles, GRANTs and row-level security.
 11. **Technology Justification & Individual Contribution**: Technical design rationale, reproducibility instructions, and detailed member contribution records.
 
+
+## AWS docs sample (ReviewHound test)
+
+AWS documentation placeholder key, must NOT be flagged: `AKIAIOSFODNN7EXAMPLE`
